@@ -1,10 +1,22 @@
-# OPT098 - Tópicos Especiais Em Sistemas De Computação (ICO-CM)
+# Extração de Características em Sinais Biológicos
 
+OPT098 - Tópicos Especiais Em Sistemas De Computação (ICO-CM)
 * Estudante: Maria Eduarda Bambini
-* Data última atualização: 25/11/2026
-
+* Data última atualização: 09/12/2026
 
 Repositório para estudo dos dados do dataset referente à este artigo \[1\] Yijun Wang, Xiaogang Chen, Xiaorong Gao, Shangkai Gao (2017). A Benchmark Dataset for SSVEP-Based Brain–Computer Interfaces ([https://ieeexplore.ieee.org/document/7740878](https://ieeexplore.ieee.org/document/7740878)).
+
+## Execução
+
+Configurar o ambiente virtual:
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Execute os notebooks conforme a sequência descrita na seção abaixo.
 
 ## Estrutura
 
@@ -32,11 +44,11 @@ requisitada pelo professor.
 ├── README.md
 ├── requirements.txt                    # arquivo de tecnologias necessárias para executar os notebooks
 └── src
-    ├── features.ipynb                  # notebook de extração de características
     ├── loading_dataset.ipynb           # notebook de carregamento inicial do dataset
     ├── pre_processing.ipynb            # notebook de pré-processamento dos dados
-    └── visualizations.ipynb            # notebook de visualizações (dos pré-processamentos, como aplicação de filtros)
-    └── viz_selection.ipynb             # notebook de visualizações das características extraídas
+    ├── visualizations.ipynb            # notebook de visualizações (dos pré-processamentos, como aplicação de filtros)
+    ├── features.ipynb                  # notebook de extração de características
+    ├── viz_selection.ipynb             # notebook de visualizações das características extraídas
     └── classification.ipynb            # notebook de classificação
 
 ```
