@@ -36,4 +36,7 @@ requisitada pelo professor.
     ├── loading_dataset.ipynb           # notebook de carregamento inicial do dataset
     ├── pre_processing.ipynb            # notebook de pré-processamento dos dados
     └── visualizations.ipynb            # notebook de visualizações (dos pré-processamentos, como aplicação de filtros)
+    └── viz_selection.ipynb             # notebook de visualizações das características extraídas
+    └── classification.ipynb            # notebook de classificação
+
 ```
